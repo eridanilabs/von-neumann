@@ -14,6 +14,8 @@ Date: December 5, 2026
 
 The overall direction is sound once you draw a sharp line between **deterministic provisioning** and **agent-driven onboarding**.
 
+The [worker image trust proposal](worker-image-trust.md) describes how an agent can author the recipe without controlling that boundary: independent verification, human approval of the image digest, and per-instance enrollment.
+
 ### 1. Two-layer pipeline: deterministic substrate + optional agent last-mile
 
 Do not use an AI agent to install the operating system, base packages, Tailscale, or system services. Everything required to reach a known-good baseline should stay declarative and reproducible:
